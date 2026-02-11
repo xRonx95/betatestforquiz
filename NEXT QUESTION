@@ -1,0 +1,1130 @@
+<?php
+// question_bank.php
+
+function get_question_bank() {
+
+  $mcq = [
+
+    [
+      "key" => "mcq_01",
+      "prompt" => "What does SDLC stand for?",
+      "choices" => [
+        "A" => "System Design Level Code",
+        "B" => "Software Development Life Cycle",
+        "C" => "Software Design Logic Code",
+        "D" => "System Development Logic Cycle"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_02",
+      "prompt" => "SDLC is mainly used to ____ software systems.",
+      "choices" => [
+        "A" => "market",
+        "B" => "design, develop, test, and maintain",
+        "C" => "sell",
+        "D" => "advertise"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_03",
+      "prompt" => "Which of the following is NOT a main goal of SDLC?",
+      "choices" => [
+        "A" => "Deliver high-quality software",
+        "B" => "Meet user requirements",
+        "C" => "Finish on time and within budget",
+        "D" => "Eliminate all project risks"
+      ],
+      "answer" => "D"
+    ],
+    [
+      "key" => "mcq_04",
+      "prompt" => "Agile Methodology is best described as ____.",
+      "choices" => [
+        "A" => "Rigid and fixed",
+        "B" => "Flexible and iterative",
+        "C" => "Sequential and linear",
+        "D" => "Documentation-heavy"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_05",
+      "prompt" => "Agile focuses heavily on ____.",
+      "choices" => [
+        "A" => "strict rules",
+        "B" => "customer collaboration",
+        "C" => "long documentation",
+        "D" => "final delivery only"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_06",
+      "prompt" => "In Agile, software is delivered ____.",
+      "choices" => [
+        "A" => "only at the end",
+        "B" => "in small, manageable parts",
+        "C" => "after documentation",
+        "D" => "once per year"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_07",
+      "prompt" => "Agile development cycles are called ____.",
+      "choices" => [
+        "A" => "phases",
+        "B" => "modules",
+        "C" => "sprints",
+        "D" => "levels"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_08",
+      "prompt" => "A sprint usually lasts ____.",
+      "choices" => [
+        "A" => "1–4 weeks",
+        "B" => "6 months",
+        "C" => "1 year",
+        "D" => "2 days"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_09",
+      "prompt" => "Which model follows a linear and sequential approach?",
+      "choices" => [
+        "A" => "Agile",
+        "B" => "Scrum",
+        "C" => "Kanban",
+        "D" => "Waterfall"
+      ],
+      "answer" => "D"
+    ],
+    [
+      "key" => "mcq_10",
+      "prompt" => "In Waterfall, requirements are ____.",
+      "choices" => [
+        "A" => "flexible",
+        "B" => "changed every sprint",
+        "C" => "fixed at the beginning",
+        "D" => "optional"
+      ],
+      "answer" => "C"
+    ],
+
+    [
+      "key" => "mcq_11",
+      "prompt" => "Testing in Agile is done ____.",
+      "choices" => [
+        "A" => "after development only",
+        "B" => "continuously",
+        "C" => "once per project",
+        "D" => "after deployment"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_12",
+      "prompt" => "Which Agile value emphasizes teamwork?",
+      "choices" => [
+        "A" => "Processes over people",
+        "B" => "Individuals and interactions",
+        "C" => "Contracts over collaboration",
+        "D" => "Plans over change"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_13",
+      "prompt" => "Agile values working software over ____.",
+      "choices" => [
+        "A" => "coding",
+        "B" => "testing",
+        "C" => "extensive documentation",
+        "D" => "planning"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_14",
+      "prompt" => "Agile welcomes changing requirements even ____.",
+      "choices" => [
+        "A" => "before planning",
+        "B" => "late in development",
+        "C" => "after deployment",
+        "D" => "only at the start"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_15",
+      "prompt" => "Frequent delivery in Agile allows teams to ____.",
+      "choices" => [
+        "A" => "delay feedback",
+        "B" => "receive feedback early",
+        "C" => "avoid testing",
+        "D" => "skip reviews"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_16",
+      "prompt" => "Face-to-face communication in Agile improves ____.",
+      "choices" => [
+        "A" => "confusion",
+        "B" => "clarity and collaboration",
+        "C" => "documentation size",
+        "D" => "project delay"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_17",
+      "prompt" => "Which Agile principle focuses on avoiding unnecessary work?",
+      "choices" => [
+        "A" => "Complexity",
+        "B" => "Simplicity",
+        "C" => "Speed",
+        "D" => "Cost"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_18",
+      "prompt" => "Sprint planning is used to ____.",
+      "choices" => [
+        "A" => "select tasks",
+        "B" => "deploy software",
+        "C" => "write documentation",
+        "D" => "end the project"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_19",
+      "prompt" => "At the end of each sprint, a ____ is conducted.",
+      "choices" => [
+        "A" => "deployment",
+        "B" => "review",
+        "C" => "shutdown",
+        "D" => "audit"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_20",
+      "prompt" => "Feedback from sprint reviews is used to ____.",
+      "choices" => [
+        "A" => "cancel the project",
+        "B" => "improve future sprints",
+        "C" => "increase cost",
+        "D" => "reduce quality"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_21",
+      "prompt" => "Which Agile model uses visual boards?",
+      "choices" => [
+        "A" => "Scrum",
+        "B" => "XP",
+        "C" => "Kanban",
+        "D" => "Lean"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_22",
+      "prompt" => "The most popular Agile model is ____.",
+      "choices" => [
+        "A" => "Lean",
+        "B" => "XP",
+        "C" => "Scrum",
+        "D" => "RAD"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_23",
+      "prompt" => "Extreme Programming (XP) focuses on ____.",
+      "choices" => [
+        "A" => "documentation",
+        "B" => "technical excellence",
+        "C" => "budget planning",
+        "D" => "management only"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_24",
+      "prompt" => "Lean methodology aims to ____.",
+      "choices" => [
+        "A" => "increase waste",
+        "B" => "eliminate waste",
+        "C" => "increase cost",
+        "D" => "delay delivery"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_25",
+      "prompt" => "One advantage of Agile is ____.",
+      "choices" => [
+        "A" => "slow delivery",
+        "B" => "fast delivery of working software",
+        "C" => "no testing",
+        "D" => "fixed requirements"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_26",
+      "prompt" => "Continuous testing in Agile helps ____.",
+      "choices" => [
+        "A" => "find errors early",
+        "B" => "delay fixes",
+        "C" => "increase bugs",
+        "D" => "avoid reviews"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_27",
+      "prompt" => "Agile promotes teamwork and ____.",
+      "choices" => [
+        "A" => "isolation",
+        "B" => "competition",
+        "C" => "collaboration",
+        "D" => "conflict"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_28",
+      "prompt" => "Which is a disadvantage of Agile?",
+      "choices" => [
+        "A" => "Strong communication required",
+        "B" => "Fast delivery",
+        "C" => "Early testing",
+        "D" => "Customer satisfaction"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_29",
+      "prompt" => "Agile may be difficult for ____ projects.",
+      "choices" => [
+        "A" => "small",
+        "B" => "simple",
+        "C" => "very large",
+        "D" => "short-term"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_30",
+      "prompt" => "Limited documentation in Agile may affect ____.",
+      "choices" => [
+        "A" => "coding",
+        "B" => "maintenance",
+        "C" => "testing",
+        "D" => "deployment"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_31",
+      "prompt" => "Agile requires active ____ involvement.",
+      "choices" => [
+        "A" => "tester",
+        "B" => "manager",
+        "C" => "customer",
+        "D" => "designer"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_32",
+      "prompt" => "Agile is best used when requirements ____.",
+      "choices" => [
+        "A" => "never change",
+        "B" => "change frequently",
+        "C" => "are unknown forever",
+        "D" => "are fixed"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_33",
+      "prompt" => "Agile is ideal for projects that require ____.",
+      "choices" => [
+        "A" => "rigidity",
+        "B" => "innovation",
+        "C" => "long delays",
+        "D" => "no feedback"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_34",
+      "prompt" => "Which real-life example was given for Agile?",
+      "choices" => [
+        "A" => "Banking system",
+        "B" => "Online exam system",
+        "C" => "Inventory system",
+        "D" => "Payroll system"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_35",
+      "prompt" => "Which feature was developed in Sprint 1 of the example?",
+      "choices" => [
+        "A" => "Scoring",
+        "B" => "UI improvements",
+        "C" => "Login & registration",
+        "D" => "Leaderboard"
+      ],
+      "answer" => "C"
+    ],
+
+    [
+      "key" => "mcq_36",
+      "prompt" => "Sprint 2 in the example focused on ____.",
+      "choices" => [
+        "A" => "UI design",
+        "B" => "MCQ module",
+        "C" => "Deployment",
+        "D" => "Security"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_37",
+      "prompt" => "Sprint 3 added ____.",
+      "choices" => [
+        "A" => "Login",
+        "B" => "MCQ",
+        "C" => "Scoring & leaderboard",
+        "D" => "UI"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_38",
+      "prompt" => "Sprint 4 focused on ____.",
+      "choices" => [
+        "A" => "Backend logic",
+        "B" => "Database",
+        "C" => "UI improvements",
+        "D" => "Security"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_39",
+      "prompt" => "Each sprint in Agile delivers ____.",
+      "choices" => [
+        "A" => "documentation only",
+        "B" => "functional improvements",
+        "C" => "unfinished code",
+        "D" => "plans only"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_40",
+      "prompt" => "Agile emphasizes continuous ____.",
+      "choices" => [
+        "A" => "delay",
+        "B" => "improvement",
+        "C" => "cost increase",
+        "D" => "documentation"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_41",
+      "prompt" => "Which Agile value prioritizes flexibility?",
+      "choices" => [
+        "A" => "Following a strict plan",
+        "B" => "Responding to change",
+        "C" => "Contract negotiation",
+        "D" => "Detailed documentation"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_42",
+      "prompt" => "Agile improves software quality through ____.",
+      "choices" => [
+        "A" => "late testing",
+        "B" => "continuous testing",
+        "C" => "no reviews",
+        "D" => "fixed phases"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_43",
+      "prompt" => "Which Agile model focuses on workflow visualization?",
+      "choices" => [
+        "A" => "Scrum",
+        "B" => "XP",
+        "C" => "Kanban",
+        "D" => "RAD"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_44",
+      "prompt" => "Agile encourages ____ communication.",
+      "choices" => [
+        "A" => "written only",
+        "B" => "face-to-face",
+        "C" => "delayed",
+        "D" => "formal only"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_45",
+      "prompt" => "Agile is more suitable than Waterfall when ____.",
+      "choices" => [
+        "A" => "requirements are fixed",
+        "B" => "change is expected",
+        "C" => "no feedback is needed",
+        "D" => "testing is late"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_46",
+      "prompt" => "One risk in Waterfall is discovering issues ____.",
+      "choices" => [
+        "A" => "early",
+        "B" => "during planning",
+        "C" => "late in development",
+        "D" => "during design"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_47",
+      "prompt" => "Agile allows changes without ____.",
+      "choices" => [
+        "A" => "testing",
+        "B" => "planning",
+        "C" => "restarting the entire process",
+        "D" => "documentation"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_48",
+      "prompt" => "Agile supports frequent ____.",
+      "choices" => [
+        "A" => "delays",
+        "B" => "deliveries",
+        "C" => "shutdowns",
+        "D" => "approvals"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_49",
+      "prompt" => "Customer feedback in Agile is gathered ____.",
+      "choices" => [
+        "A" => "only at the end",
+        "B" => "throughout development",
+        "C" => "after documentation",
+        "D" => "before coding only"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_50",
+      "prompt" => "Agile teams regularly review their work to ____.",
+      "choices" => [
+        "A" => "stop progress",
+        "B" => "make adjustments",
+        "C" => "increase cost",
+        "D" => "avoid feedback"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_51",
+      "prompt" => "Agile helps manage complexity by using ____.",
+      "choices" => [
+        "A" => "long phases",
+        "B" => "structured documentation",
+        "C" => "iterative development",
+        "D" => "fixed schedules"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_52",
+      "prompt" => "Agile development environment is described as ____.",
+      "choices" => [
+        "A" => "static",
+        "B" => "dynamic",
+        "C" => "unchanging",
+        "D" => "predictable"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_53",
+      "prompt" => "Which Agile benefit improves client satisfaction?",
+      "choices" => [
+        "A" => "No feedback",
+        "B" => "Frequent customer feedback",
+        "C" => "Late delivery",
+        "D" => "Fixed scope"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_54",
+      "prompt" => "Agile development breaks work into ____.",
+      "choices" => [
+        "A" => "years",
+        "B" => "iterations",
+        "C" => "departments",
+        "D" => "contracts"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_55",
+      "prompt" => "Which is NOT an Agile advantage?",
+      "choices" => [
+        "A" => "Flexibility",
+        "B" => "Fast delivery",
+        "C" => "Easy change handling",
+        "D" => "Heavy documentation"
+      ],
+      "answer" => "D"
+    ],
+
+    [
+      "key" => "mcq_56",
+      "prompt" => "Agile focuses more on people than ____.",
+      "choices" => [
+        "A" => "communication",
+        "B" => "processes and tools",
+        "C" => "teamwork",
+        "D" => "customers"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_57",
+      "prompt" => "Scrum uses ____ length sprints.",
+      "choices" => [
+        "A" => "random",
+        "B" => "fixed",
+        "C" => "yearly",
+        "D" => "unplanned"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_58",
+      "prompt" => "Kanban helps teams track ____.",
+      "choices" => [
+        "A" => "budgets",
+        "B" => "workflow",
+        "C" => "contracts",
+        "D" => "deadlines only"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_59",
+      "prompt" => "XP emphasizes high-quality ____.",
+      "choices" => [
+        "A" => "documentation",
+        "B" => "code",
+        "C" => "design only",
+        "D" => "testing only"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_60",
+      "prompt" => "Lean development improves ____.",
+      "choices" => [
+        "A" => "waste",
+        "B" => "efficiency",
+        "C" => "delay",
+        "D" => "complexity"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_61",
+      "prompt" => "Agile development helps detect issues ____.",
+      "choices" => [
+        "A" => "very late",
+        "B" => "early",
+        "C" => "after release",
+        "D" => "never"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_62",
+      "prompt" => "Agile requires strong ____ among team members.",
+      "choices" => [
+        "A" => "isolation",
+        "B" => "competition",
+        "C" => "communication",
+        "D" => "conflict"
+      ],
+      "answer" => "C"
+    ],
+    [
+      "key" => "mcq_63",
+      "prompt" => "Which Agile disadvantage relates to scale?",
+      "choices" => [
+        "A" => "Not flexible",
+        "B" => "Difficult for large projects",
+        "C" => "Slow delivery",
+        "D" => "Late testing"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_64",
+      "prompt" => "Agile documentation is often ____.",
+      "choices" => [
+        "A" => "extensive",
+        "B" => "limited",
+        "C" => "mandatory",
+        "D" => "unchanging"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_65",
+      "prompt" => "Without customer participation, Agile may ____.",
+      "choices" => [
+        "A" => "improve",
+        "B" => "fail",
+        "C" => "speed up",
+        "D" => "simplify"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_66",
+      "prompt" => "Agile suits environments that demand ____.",
+      "choices" => [
+        "A" => "rigidity",
+        "B" => "flexibility",
+        "C" => "fixed scope",
+        "D" => "no feedback"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_67",
+      "prompt" => "Agile supports continuous ____ delivery.",
+      "choices" => [
+        "A" => "document",
+        "B" => "working software",
+        "C" => "contracts",
+        "D" => "reports"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_68",
+      "prompt" => "Agile improves user satisfaction by ____.",
+      "choices" => [
+        "A" => "ignoring feedback",
+        "B" => "involving users",
+        "C" => "delaying releases",
+        "D" => "limiting changes"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_69",
+      "prompt" => "Agile methodology is considered ____.",
+      "choices" => [
+        "A" => "outdated",
+        "B" => "modern and effective",
+        "C" => "rigid",
+        "D" => "obsolete"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_70",
+      "prompt" => "Agile breaks development into small ____.",
+      "choices" => [
+        "A" => "contracts",
+        "B" => "iterations",
+        "C" => "years",
+        "D" => "departments"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_71",
+      "prompt" => "Agile focuses on delivering value ____.",
+      "choices" => [
+        "A" => "at the end only",
+        "B" => "frequently",
+        "C" => "once",
+        "D" => "after documentation"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_72",
+      "prompt" => "Agile allows teams to adapt to ____.",
+      "choices" => [
+        "A" => "static plans",
+        "B" => "change",
+        "C" => "rigidity",
+        "D" => "fixed scope"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_73",
+      "prompt" => "Sprint reviews help improve ____.",
+      "choices" => [
+        "A" => "future sprints",
+        "B" => "contracts",
+        "C" => "deadlines",
+        "D" => "documentation only"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_74",
+      "prompt" => "Agile emphasizes collaboration between developers and ____.",
+      "choices" => [
+        "A" => "managers only",
+        "B" => "customers",
+        "C" => "auditors",
+        "D" => "vendors"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_75",
+      "prompt" => "Agile ensures software aligns with ____.",
+      "choices" => [
+        "A" => "developer preference",
+        "B" => "user needs",
+        "C" => "fixed plans",
+        "D" => "documentation"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_76",
+      "prompt" => "Agile is suitable for projects requiring rapid ____.",
+      "choices" => [
+        "A" => "delay",
+        "B" => "delivery",
+        "C" => "documentation",
+        "D" => "approval"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_77",
+      "prompt" => "Agile reduces risk by ____.",
+      "choices" => [
+        "A" => "late testing",
+        "B" => "continuous feedback",
+        "C" => "fixed requirements",
+        "D" => "long phases"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_78",
+      "prompt" => "Agile promotes transparency through ____.",
+      "choices" => [
+        "A" => "visual tools",
+        "B" => "hidden work",
+        "C" => "delays",
+        "D" => "rigidity"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_79",
+      "prompt" => "Agile teams aim for steady ____.",
+      "choices" => [
+        "A" => "progress",
+        "B" => "delay",
+        "C" => "shutdown",
+        "D" => "conflict"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_80",
+      "prompt" => "Agile development is best described as ____.",
+      "choices" => [
+        "A" => "static",
+        "B" => "iterative",
+        "C" => "rigid",
+        "D" => "unchanging"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_81",
+      "prompt" => "Agile encourages teams to reflect and ____.",
+      "choices" => [
+        "A" => "ignore mistakes",
+        "B" => "adjust behavior",
+        "C" => "stop working",
+        "D" => "avoid feedback"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_82",
+      "prompt" => "Agile supports early delivery of ____.",
+      "choices" => [
+        "A" => "documentation",
+        "B" => "working software",
+        "C" => "contracts",
+        "D" => "plans"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_83",
+      "prompt" => "Which Agile value emphasizes customer involvement?",
+      "choices" => [
+        "A" => "Contract negotiation",
+        "B" => "Customer collaboration",
+        "C" => "Process control",
+        "D" => "Documentation"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_84",
+      "prompt" => "Agile reduces waste by focusing on ____.",
+      "choices" => [
+        "A" => "necessary features",
+        "B" => "extra features",
+        "C" => "unused code",
+        "D" => "documentation"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_85",
+      "prompt" => "Agile thrives in environments that are ____.",
+      "choices" => [
+        "A" => "predictable",
+        "B" => "fast-changing",
+        "C" => "fixed",
+        "D" => "unchanging"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_86",
+      "prompt" => "Agile teams work closely to improve ____.",
+      "choices" => [
+        "A" => "software quality",
+        "B" => "delays",
+        "C" => "conflict",
+        "D" => "waste"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_87",
+      "prompt" => "Agile minimizes risk by delivering software ____.",
+      "choices" => [
+        "A" => "once",
+        "B" => "incrementally",
+        "C" => "after planning",
+        "D" => "after documentation"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_88",
+      "prompt" => "Agile success depends heavily on ____.",
+      "choices" => [
+        "A" => "tools",
+        "B" => "people and collaboration",
+        "C" => "documentation",
+        "D" => "contracts"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_89",
+      "prompt" => "Agile encourages adapting plans based on ____.",
+      "choices" => [
+        "A" => "assumptions",
+        "B" => "feedback",
+        "C" => "contracts",
+        "D" => "rules"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_90",
+      "prompt" => "Agile supports continuous ____ from customers.",
+      "choices" => [
+        "A" => "silence",
+        "B" => "feedback",
+        "C" => "delay",
+        "D" => "approval"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_91",
+      "prompt" => "Agile methodology aims to improve ____ satisfaction.",
+      "choices" => [
+        "A" => "developer",
+        "B" => "customer",
+        "C" => "manager",
+        "D" => "vendor"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_92",
+      "prompt" => "Agile allows teams to respond quickly to ____.",
+      "choices" => [
+        "A" => "rigidity",
+        "B" => "change",
+        "C" => "contracts",
+        "D" => "documentation"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_93",
+      "prompt" => "Agile methodology is widely used because it is ____.",
+      "choices" => [
+        "A" => "slow",
+        "B" => "adaptable",
+        "C" => "rigid",
+        "D" => "outdated"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_94",
+      "prompt" => "Agile development emphasizes frequent ____.",
+      "choices" => [
+        "A" => "meetings",
+        "B" => "working releases",
+        "C" => "documents",
+        "D" => "delays"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_95",
+      "prompt" => "Agile ensures transparency through ____ progress.",
+      "choices" => [
+        "A" => "hidden",
+        "B" => "visible",
+        "C" => "delayed",
+        "D" => "restricted"
+      ],
+      "answer" => "B"
+    ],
+
+    [
+      "key" => "mcq_96",
+      "prompt" => "Agile methodology supports early ____.",
+      "choices" => [
+        "A" => "failure",
+        "B" => "problem detection",
+        "C" => "delay",
+        "D" => "shutdown"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_97",
+      "prompt" => "Agile encourages continuous learning and ____.",
+      "choices" => [
+        "A" => "improvement",
+        "B" => "delay",
+        "C" => "conflict",
+        "D" => "rigidity"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_98",
+      "prompt" => "Agile breaks projects into ____ parts.",
+      "choices" => [
+        "A" => "large",
+        "B" => "manageable",
+        "C" => "fixed",
+        "D" => "random"
+      ],
+      "answer" => "B"
+    ],
+    [
+      "key" => "mcq_99",
+      "prompt" => "Agile methodology improves project outcomes through ____.",
+      "choices" => [
+        "A" => "collaboration",
+        "B" => "isolation",
+        "C" => "rigidity",
+        "D" => "delay"
+      ],
+      "answer" => "A"
+    ],
+    [
+      "key" => "mcq_100",
+      "prompt" => "Agile remains popular because it supports ____ software development.",
+      "choices" => [
+        "A" => "slow",
+        "B" => "flexible",
+        "C" => "rigid",
+        "D" => "outdated"
+      ],
+      "answer" => "B"
+    ]
+
+  ];
+
+  return ["mcq" => $mcq, "ident" => []];
+}
